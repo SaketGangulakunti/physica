@@ -1,0 +1,83 @@
+PHYSICA
+=======
+
+Open-Source Scientific 2D Physics Laboratory
+Version 0.1.1
+Developed by Saket Gangulakunti
+License: GNU General Public License v3.0 only (GPL-3.0-only)
+
+WHAT IT IS
+----------
+PHYSICA is a real-time interactive 2D rigid-body physics simulation
+environment written in modern C++. It is designed for education,
+experimentation and as a clean reference implementation of classic
+impulse-based physics algorithms.
+
+It is intentionally focused on 2D Newtonian mechanics with high
+numerical care (fixed high-rate steps, energy tracking, configurable
+solver iterations, optional Verlet integrator) rather than claiming
+to be a full 3D research-grade multiphysics suite.
+
+FEATURES (v0.1.1)
+-----------------
+- Circle and axis-aligned box rigid bodies
+- Gravity, linear/angular damping, optional quadratic air drag
+- Circle–circle and circle–box collision detection
+- Sequential impulse collision response with restitution and friction
+- Position correction (Baumgarte) and configurable solver iterations
+- Spring constraints with stiffness and damping
+- Semi-implicit Euler and Velocity Verlet integrators
+- Live kinetic / potential energy monitoring
+- Eight ready-to-run scientific experiments
+- Motion trails and velocity visualisation
+- SDL2 hardware-accelerated rendering
+- Cross-platform: Linux binary + Windows x64 portable EXE
+  (custom icon and version resource embedded in the Windows executable)
+- Full GPL-3.0-only licensing, professional branding, documentation
+
+EXPERIMENTS
+-----------
+1. Bouncing Balls
+2. Projectile Motion
+3. Pendulum
+4. Double Spring
+5. Elastic Collision Study
+6. Orbital (Central Force approximation)
+7. Newton Cradle Approx
+8. High-Energy Impacts
+
+BUILDING
+--------
+Requires CMake >= 3.16, C++17 compiler, SDL2 + SDL2_ttf development packages.
+
+  mkdir build && cd build
+  cmake .. -DCMAKE_BUILD_TYPE=Release
+  cmake --build . -j
+  ./PHYSICA
+
+See docs/building.md and the Installation PDF for details.
+
+PLATFORM SUPPORT
+----------------
+- Linux x86_64 (tested binary included)
+- Windows x64 (cross-compiled portable package with embedded icon)
+
+ROADMAP (NOT YET IMPLEMENTED)
+-----------------------------
+- True inverse-square gravity
+- Box–box and oriented box collisions
+- Continuous collision detection
+- Mouse interaction and property editing
+- Scene save/load
+- Full 3D physics and model loading (glTF/OBJ) — future major version
+- Higher-order integrators and constraint solvers suitable for
+  precision scientific work
+
+ATTRIBUTION
+-----------
+PHYSICA — Developed by Saket Gangulakunti
+Copyright (C) 2026 Saket Gangulakunti
+License: GNU GPL-3.0-only
+
+There is NO WARRANTY. This is free software; you are welcome to
+redistribute it under the terms of the GPL-3.0-only license.

@@ -1,0 +1,34 @@
+# Build
+build/
+cmake-build-*/
+out/
+*.o
+*.a
+*.so
+*.exe
+*.dll
+*.dylib
+
+# IDE
+.vscode/
+.idea/
+*.user
+*.suo
+CMakeLists.txt.user
+
+# OS
+.DS_Store
+Thumbs.db
+*~
+
+# Temporary
+*.tmp
+*.log
+*.swp
+
+# Release packages (keep structure, ignore large binaries if desired)
+# release/windows-x64/*.exe
+
+# Python
+__pycache__/
+*.pyc
